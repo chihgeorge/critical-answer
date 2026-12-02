@@ -2,6 +2,11 @@
 
 All notable changes to Critical Answer are documented here.
 
+## [0.117.0.1] - 2026-12-03
+
+### Changed
+- The agent rules name `/gstack-ship` (gstack renamed `/ship`) and no longer route bugs to `/investigate`, which gstack removed.
+
 ## [0.117.0.0] - 2026-11-23
 
 ### Added
