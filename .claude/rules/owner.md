@@ -82,7 +82,7 @@ VERSION、CHANGELOG.md、package.json 的版號只由 release PR 改；一般 PR
 所有給站長看的文字：聊天、進度回報、AskUserQuestion 的問題和選項、給子代理或其他 session 的訊息，都用繁中。只有程式碼、指令、識別字維持英文。長對話、壓縮後、skill 範本是英文都一樣。（已提醒 5 次。）
 
 ### B2. 需要站長回答或決定時，用 AskUserQuestion
-不要把問題只寫在文字結尾。純報告、沒有要決定的事，可以只用文字。例外：/ship 的版號由 Claude 自己決定，不用問。
+不要把問題只寫在文字結尾。純報告、沒有要決定的事，可以只用文字。例外：/gstack-ship 的版號由 Claude 自己決定，不用問。
 
 ### B3. 一次只問一件事
 一個 AskUserQuestion 只放一個問題，站長一件一件處理。不用 preview 欄位，內容寫進問題本身（Remote Control 看不到 preview）。
@@ -92,7 +92,7 @@ VERSION、CHANGELOG.md、package.json 的版號只由 release PR 改；一般 PR
 ## C. 只當說明（不自動檢查）
 
 ### C1. 每個改動都走 gstack 流程
-建置 → 測試 → /review → 修 → /ship → CI 全綠自動合併（`gh pr merge <n> --auto --squash --match-head-commit <sha>`）→ /canary。不手動 `git push` + `gh pr create`。例行步驟不用問，只有真正要決定的事才問。
+建置 → 測試 → /review → 修 → /gstack-ship → CI 全綠自動合併（`gh pr merge <n> --auto --squash --match-head-commit <sha>`）→ /canary。不手動 `git push` + `gh pr create`。例行步驟不用問，只有真正要決定的事才問。
 
 ### C2. 不是小事的新功能先跑 /autoplan
 跳過要說明原因（一行修正、文案、健檢修正可以跳）。
