@@ -29,20 +29,20 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261124.2",
-    "@playwright/test": "^1.65.1",
+    "@cloudflare/workers-types": "^5.20261201.1",
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/postcss": "^4",
-    "@types/node": "^26.6.7",
+    "@types/node": "^26.6.11",
     "@types/qrcode": "^1.5.6",
-    "@types/react": "^19.3.1",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
-    "knip": "^6.48.0",
+    "knip": "^6.50.0",
     "tailwindcss": "^4",
     "typescript": "^6",
-    "vitest": "^5.1.1",
-    "wrangler": "^4.168.0"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.170.0"
   },
   "knip": {
     "entry": [
