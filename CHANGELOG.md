@@ -2,6 +2,11 @@
 
 All notable changes to Critical Answer are documented here.
 
+## [0.117.1.0] - 2026-12-15
+
+### Added
+- `docs/designs/simplify-and-mode-split-research.md`: research notes on simpler rules, cleaner screens, a more flexible bank, the 16-system review for #472, and the idea of a party mode and a solo mode. Research only, no code change.
+
 ## [0.117.0.1] - 2026-12-03
 
 ### Changed
